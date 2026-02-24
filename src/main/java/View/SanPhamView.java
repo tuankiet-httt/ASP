@@ -126,8 +126,8 @@ add(btnSearch);
         btnAdd.setBounds(30, 270, 100, 30);
         add(btnAdd);
 
-        JButton btnUpdate = new JButton("Sửa");
-        btnUpdate.setBounds(150, 270, 100, 30);
+        JButton btnUpdate = new JButton("Cập nhật");
+        btnUpdate.setBounds(150, 270, 100, 40);
         add(btnUpdate);
 
         JButton btnDelete = new JButton("Xóa");
